@@ -1,0 +1,54 @@
+[26-Feb-2026 21:04:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Foundation\Configuration\ApplicationBuilder::build() in /home/saadhucn/vetstock-manager/bootstrap/app.php:21
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/artisan(14): require_once()
+#1 {main}
+  thrown in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 21
+[26-Feb-2026 21:04:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Foundation\Configuration\ApplicationBuilder::build() in /home/saadhucn/vetstock-manager/bootstrap/app.php:21
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/artisan(14): require_once()
+#1 {main}
+  thrown in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 21
+[26-Feb-2026 21:04:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Foundation\Configuration\ApplicationBuilder::build() in /home/saadhucn/vetstock-manager/bootstrap/app.php:21
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/artisan(14): require_once()
+#1 {main}
+  thrown in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 21
+[26-Feb-2026 21:04:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Foundation\Configuration\ApplicationBuilder::build() in /home/saadhucn/vetstock-manager/bootstrap/app.php:21
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/artisan(14): require_once()
+#1 {main}
+  thrown in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 21
+[26-Feb-2026 21:10:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Foundation\Configuration\ApplicationBuilder::build() in /home/saadhucn/vetstock-manager/bootstrap/app.php:21
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/artisan(14): require_once()
+#1 {main}
+  thrown in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 21
+[26-Feb-2026 21:10:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Foundation\Configuration\ApplicationBuilder::build() in /home/saadhucn/vetstock-manager/bootstrap/app.php:21
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/artisan(14): require_once()
+#1 {main}
+  thrown in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 21
+[26-Feb-2026 21:12:53 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Foundation\Configuration\ApplicationBuilder::withRouting(): Argument #1 ($using) must be of type ?Closure, string given, called in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 8 and defined in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:152
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/bootstrap/app.php(8): Illuminate\Foundation\Configuration\ApplicationBuilder->withRouting()
+#1 /home/saadhucn/vetstock-manager/artisan(14): require_once('/home/saadhucn/...')
+#2 {main}
+  thrown in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php on line 152
+[26-Feb-2026 21:12:53 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Foundation\Configuration\ApplicationBuilder::withRouting(): Argument #1 ($using) must be of type ?Closure, string given, called in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 8 and defined in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:152
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/bootstrap/app.php(8): Illuminate\Foundation\Configuration\ApplicationBuilder->withRouting()
+#1 /home/saadhucn/vetstock-manager/artisan(14): require_once('/home/saadhucn/...')
+#2 {main}
+  thrown in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php on line 152
+[26-Feb-2026 21:12:53 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Foundation\Configuration\ApplicationBuilder::withRouting(): Argument #1 ($using) must be of type ?Closure, string given, called in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 8 and defined in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:152
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/bootstrap/app.php(8): Illuminate\Foundation\Configuration\ApplicationBuilder->withRouting()
+#1 /home/saadhucn/vetstock-manager/artisan(14): require_once('/home/saadhucn/...')
+#2 {main}
+  thrown in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php on line 152
+[26-Feb-2026 21:12:54 UTC] PHP Fatal error:  Uncaught TypeError: Illuminate\Foundation\Configuration\ApplicationBuilder::withRouting(): Argument #1 ($using) must be of type ?Closure, string given, called in /home/saadhucn/vetstock-manager/bootstrap/app.php on line 8 and defined in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:152
+Stack trace:
+#0 /home/saadhucn/vetstock-manager/bootstrap/app.php(8): Illuminate\Foundation\Configuration\ApplicationBuilder->withRouting()
+#1 /home/saadhucn/vetstock-manager/artisan(14): require_once('/home/saadhucn/...')
+#2 {main}
+  thrown in /home/saadhucn/vetstock-manager/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php on line 152
